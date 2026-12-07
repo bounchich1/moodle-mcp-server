@@ -1,0 +1,24 @@
+# Credentials and local configuration
+.env
+.env.*
+*.local.toml
+*.local.json
+
+# Private material, account state, and diagnostics
+.state/
+.cache/
+downloads/
+workspaces/
+*.log
+
+# Python build and environment files
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.test-*/
+.release-smoke/
+dist/
+build/
+*.egg-info/

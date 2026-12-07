@@ -1,0 +1,22 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "moodle-labs",
+  "version": "0.3.2",
+  "description": "Local Moodle coursework tools, private account setup, and resumable lab workspaces through one unified skill.",
+  "extensions": {
+    "com.openai": {
+      "onboardingSkill": "./skills/moodle-mcp/SKILL.md",
+      "requires_local_executor": true,
+      "interface": {
+        "displayName": "Moodle Labs",
+        "shortDescription": "Retrieve Moodle labs into resumable local folders",
+        "longDescription": "Connect a Moodle account through a private local terminal, then use the moodle-mcp skill to complete labs in the active project's folder. Requires the local Python runtime; real site access is subject to account permissions.",
+        "category": "Productivity",
+        "defaultPrompt": [
+          "Connect my SFU Moodle account",
+          "Use $moodle-mcp to complete practical 3 from ТАД in this project"
+        ]
+      }
+    }
+  }
+}

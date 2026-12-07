@@ -1,0 +1,7 @@
+interface:
+  display_name: "Moodle MCP"
+  short_description: "Fetch task text and attachments; solve when requested"
+  default_prompt: "Use $moodle-mcp to fetch practical 3 from ТАД into the current project."
+
+policy:
+  allow_implicit_invocation: true

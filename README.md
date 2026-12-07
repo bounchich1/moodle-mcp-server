@@ -10,4 +10,4 @@ powershell -NoProfile -ExecutionPolicy Bypass -File .\install.ps1
 
 1. В открывшемся терминале войдите в Moodle. Включите `Remember login` для автоматического переподключения.
 2. Перезапустите Codex и откройте папку, где будут храниться работы.
-3. Вызовите навык: `$moodle-mcp ТАД, практическая 2`.
+3. Вызовите навык: `$moodle-mcp <Название предмета> <лаба>`. (@mooddle и в выпадайке выберите Mooddle labs)
